@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Burgundy Now Playing</string>
+    <string name="listener_label">Burgundy Now Playing</string>
+    <string name="widget_description">Last song you heard on Spotify or Apple Music</string>
+</resources>
